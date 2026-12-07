@@ -4,7 +4,7 @@ Lupa mematikan setrika? Alat kecil ini mengingatkanmu sebelum terlambat:
 sensor arus membaca setrika yang sedang dipakai, dan setelah 10 menit
 tanpa tombol ditekan, buzzer berbunyi berkala + LED merah menyala.
 
-Video penjelasan (60 detik): link menyusul setelah upload
+Video penjelasan (60 detik): https://www.youtube.com/shorts/ZVNqaflvnok
 
 Repo: https://github.com/oerban70-cloud/pengingat-setrika-acs712
 
